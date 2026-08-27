@@ -1,0 +1,8 @@
+# Jangan upload password user dan data transaksi asli ke internet
+/data/users.json
+/data/transactions.json
+
+# File sementara sistem operasi
+.DS_Store
+Thumbs.db
+*.log
